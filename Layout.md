@@ -1,5 +1,3 @@
-Package Layout
---------------
 PSONOVA server package is actually a suite of applications used to setup a PSOBB server.  Each folder represents a single program, save for bin, icons, mysql, mtwist, and md5.
 
 - Account Add
