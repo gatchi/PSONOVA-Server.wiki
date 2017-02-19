@@ -4,4 +4,4 @@ I realize that if you're new to PSO server development, Tethealla and Teth clone
 
 I will refer to both Teth and PSONOVA in this documentation, the latter particularly when talking about features unique to PSONOVA, and Teth when speaking more generally.
 
-Wiki started in Feb 2017.  In development.
+Wiki started in Feb 2017.
