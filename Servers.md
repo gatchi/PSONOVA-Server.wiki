@@ -14,3 +14,7 @@ Teth has default ports, all of which are connfigurable via ini files (except shi
   - DATA port: 5279+
 
 [add diagram here]
+
+Sockets and select() Overview
+-----------------------------
+A client is an entity that connects to a server.  Before a client can connect, a server must bind to a free socket.  Think of a socket as a place a cable (network connection) can connect into, like a power cable wanting electricity (client only) or an ethernet cable (client only or server acting as client).  The socket isn't the server; its just an interface the server and the network uses.  It's bound to a server (inside-facing) and a port (outside-facing).  A port on a machine can only be bound to one thing at a time.
