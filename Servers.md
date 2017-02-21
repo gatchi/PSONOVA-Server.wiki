@@ -23,3 +23,6 @@ Select checks on three lists: ReadFDs, WriteFDs, and ExceptFDs.
 
 ### ReadFDs
 todo
+
+### WriteFDs
+Data for client connections are stored in a client's send buffer (sndbuf).  When clients are ready for data, they test true for FD_ISSET() 
