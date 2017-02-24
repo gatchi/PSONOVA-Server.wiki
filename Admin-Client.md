@@ -4,18 +4,18 @@ In order to understand this client, you need to understand the process in which 
 
 Client Perspective
 ------------------
-Initiate connection to the ship
-Wait for the ok
-Initiate connection to a block
-Wait for the ok
-Send packets
+- Initiate connection to the ship
+- Wait for the ok
+- Initiate connection to a block
+- Wait for the ok
+- Send packets
 
 Ship Perspective
 ----------------
-Check for new ship connection requests and process such a connection if it exists
-Check on clients
-If theres activity from the client, check to see if its legit
-If legit, read header of packet
-If header is legit, read rest of packet
-Break if packet was received too recently (i think, some sort of DDOS protection)
-Hand off packet to either ShipProcessPacket or BlockProcessPacket depending on where client is hanging out
+- Check for new ship connection requests and process such a connection if it exists
+- Check on clients
+- If theres activity from the client, check to see if its legit
+- If legit, read header of packet
+- If header is legit, read rest of packet
+- Break if packet was received too recently (i think, some sort of DDOS protection)
+- Hand off packet to either ShipProcessPacket or BlockProcessPacket depending on where client is hanging out
