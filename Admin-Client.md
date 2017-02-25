@@ -2,7 +2,7 @@ This is a new feature of PSONOVA.  It's a mock client that can be used via termi
 
 In order to understand this client, you need to understand the process in which ship and client relate ("client" referring to the Admin Client).
 
-The following refers multiple times to special packets and PSO message format.  For more information, see [Network Protocol Messages](http://sharnoth.com/psodevwiki/doku.php?id=net:messages) from the [Phantasy Star Online Developer's Wiki](http://sharnoth.com/psodevwiki/).
+The following refers multiple times to special packets and PSO message format.  For more information, see [Network Protocol Messages](http://sharnoth.com/psodevwiki/doku.php?id=net:messages) on the [Phantasy Star Online Developer's Wiki](http://sharnoth.com/psodevwiki/).
 
 Client Perspective
 ------------------
