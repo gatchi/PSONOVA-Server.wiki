@@ -10,7 +10,7 @@ Client Perspective
 - Wait for the ok
 - Send packets
 
-The client makes a socket and connects to the ship with it.  On success, it receives a "start encryption packet" also known as Packet03 (see [link](http://sharnoth.com/psodevwiki/doku.php?id=net:messages) for a list of packets).
+The client makes a socket and connects to the block server with it.  On success, it receives a "start encryption packet" also known as Packet03 (see [link](http://sharnoth.com/psodevwiki/doku.php?id=net:messages) for a list of packets).
 
 Ship Perspective
 ----------------
