@@ -2,6 +2,8 @@ This is a new feature of PSONOVA.  It's a mock client that can be used via termi
 
 In order to understand this client, you need to understand the process in which ship and client relate ("client" referring to the Admin Client).
 
+The following refers multiple times to special packets and PSO message format.  For more information, see [Network Protocol Messages](http://sharnoth.com/psodevwiki/doku.php?id=net:messages) from the [Phantasy Star Online Developer's Wiki](http://sharnoth.com/psodevwiki/).
+
 Client Perspective
 ------------------
 - Initiate connection to the ship
@@ -23,3 +25,5 @@ Ship Perspective
 - Hand off packet to either ShipProcessPacket or BlockProcessPacket depending on where client is hanging out
 
 The ship connects to the client.  It sees that its not in a block and therefore new, starts encryption on a free connection.  During the encryption start procedure, it prepares a Packet03 to send to the client, and sets the crypt_on flag, the sendCheck flag for Packet03, and the current time in the connected, response, and savetime fields of the connection.
+
+Once it receives a packet it, it first saves the length.  It saves the first 8 bytes (chars) to the recvbuffer.  This is the message header.
