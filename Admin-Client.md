@@ -10,6 +10,9 @@ Client Perspective
 - Wait for the ok
 - Send packets
 
+### Client Procedure
+The client makes a socket and connects to the ship with it.  On success, it receives a "start encryption packet" also known as Packet03 (see [link](http://sharnoth.com/psodevwiki/doku.php?id=net:messages) for a list of packets).
+
 Ship Perspective
 ----------------
 - Check for new ship connection requests and process such a connection if it exists
@@ -19,10 +22,6 @@ Ship Perspective
 - If header is legit, read rest of packet
 - Break if packet was received too recently (i think, some sort of DDOS protection)
 - Hand off packet to either ShipProcessPacket or BlockProcessPacket depending on where client is hanging out
-
-Client Procedure
-----------------
-The client makes a socket and connects to the ship with it.  On success, it receives a "start encryption packet" also known as Packet03 (see [link](http://sharnoth.com/psodevwiki/doku.php?id=net:messages) for a list of packets).
 
 Ship Procedure
 --------------
