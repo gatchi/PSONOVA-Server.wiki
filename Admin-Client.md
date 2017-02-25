@@ -24,6 +24,8 @@ Ship Perspective
 - Break if packet was received too recently (i think, some sort of DDOS protection)
 - Hand off packet to either ShipProcessPacket or BlockProcessPacket depending on where client is hanging out
 
-The ship connects to the client.  It sees that its not in a block and therefore new, starts encryption on a free connection.  During the encryption start procedure, it prepares a Packet03 to send to the client, and sets the crypt_on flag, the sendCheck flag for Packet03, and the current time in the connected, response, and savetime fields of the connection.
+The ship connects to the client.  Seeing that the connection is new, it finds a free spot on the connection list and starts encryption.  During the encryption start procedure, it prepares a Packet03 to send to the client, and sets the crypt_on flag, the sendCheck flag for Packet03, and the current time in the connected, response, and savetime fields of the connection.  Then it waits for any responses.  If it doesn't get a response within a certain amount of time, it sends some sort of message over and over again, so it must want some sort of valid response by then.
 
-Once it receives a packet it, it first saves the length.  It saves the first 8 bytes (chars) to the recvbuffer.  This is the message header.
+The client can respond only via encrypted, compressed packets.  The information to do such is stored in the Packet03.  See PSO Dev Wiki (link at top) for more info.
+
+If the block server receives a packet, it first must verify it is a packet worth processing.  It saves the length and the first 8 bytes to a receiving buffer.  Those first eight bytes are the message header, which tells the server the size, message number, and any flags that the packet contains.
