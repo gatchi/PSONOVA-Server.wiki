@@ -22,4 +22,4 @@ Ship Perspective
 - Break if packet was received too recently (i think, some sort of DDOS protection)
 - Hand off packet to either ShipProcessPacket or BlockProcessPacket depending on where client is hanging out
 
-The ship connects to the client.  It sees that its not in a block and therefore new, and initializes the connection, followed by starting encryption.  During the encryption start procedure, it prepares a Packet03 to send to the client, and sets the crypt_on flag, the sendCheck flag for Packet03, and the current time in the connected, response, and savetime fields of the connection.
+The ship connects to the client.  It sees that its not in a block and therefore new, starts encryption on a free connection.  During the encryption start procedure, it prepares a Packet03 to send to the client, and sets the crypt_on flag, the sendCheck flag for Packet03, and the current time in the connected, response, and savetime fields of the connection.
