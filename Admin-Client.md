@@ -6,11 +6,9 @@ The following refers multiple times to special packets and PSO message format.  
 
 Client Perspective
 ------------------
-- Initiate connection to the ship
-- Wait for the ok
 - Initiate connection to a block
 - Wait for the ok
-- Send packets
+- Send packets (commands)
 
 The client makes a socket and connects to the block server with it.  On success, it receives a "start encryption packet" also known as Packet03.  The client must now extract encryption info from this packet.
 
