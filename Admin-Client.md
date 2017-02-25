@@ -12,7 +12,7 @@ Client Perspective
 - Wait for the ok
 - Send packets
 
-The client makes a socket and connects to the block server with it.  On success, it receives a "start encryption packet" also known as Packet03.
+The client makes a socket and connects to the block server with it.  On success, it receives a "start encryption packet" also known as Packet03.  The client must now extract encryption info from this packet.
 
 Ship Perspective
 ----------------
