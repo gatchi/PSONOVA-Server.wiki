@@ -10,7 +10,7 @@ Client Perspective
 - Wait for the ok
 - Send packets (commands)
 
-The client makes a socket and connects to the block server with it.  On success, it receives a "start encryption packet" also known as Packet03.  The client must now extract encryption info from this packet.
+The client makes a socket and connects to the block server with it.  On success, it receives a "start encryption packet" also known as Packet03.  The client must now extract encryption info from this packet.  Once it does, it encrypts a response packet known as Packet93 using the keys from Packet03 and sends it back.  Eventually, the client will receive a ping packet, which it will need to respond with the same packet, but encrypted using the client key.  However, this will fail if the client isnt logged onto the login server.
 
 Ship Perspective
 ----------------
