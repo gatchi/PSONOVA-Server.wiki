@@ -5,7 +5,7 @@ In order to understand this client, you need to understand the process in which 
 The following refers multiple times to special packets and PSO message format.  For more information, see [Network Protocol Messages](http://sharnoth.com/psodevwiki/doku.php?id=net:messages) on the [Phantasy Star Online Developer's Wiki](http://sharnoth.com/psodevwiki/).
 
 Client Perspective
-==================
+------------------
 - Initiate connection to a block
 - Wait for the ok
 - Send packets (commands)
@@ -13,7 +13,7 @@ Client Perspective
 The client makes a socket and connects to the block server with it.  On success, it receives a "start encryption packet" also known as Packet03.  The client must now extract encryption info from this packet.  Once it does, it encrypts a response packet known as Packet93 using the keys from Packet03 and sends it back.  Eventually, the client will receive a ping packet, which it will need to respond with the same packet, but encrypted using the client key.  However, this will fail if the client isnt logged onto the login server.
 
 Ship Perspective
-================
+----------------
 - Check for new ship connection requests and process such a connection if it exists
 - Check on clients
 - If theres activity from the client, check to see if its legit
