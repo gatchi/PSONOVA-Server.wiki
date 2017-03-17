@@ -4,5 +4,5 @@ Here's a list of [[vanilla]] Teth commands:
 :TODO:
 
 Code
-====
+----
 Chat commands are handled in [[ship_server.c]] on vanilla teth and in [[funcs4.h]] on PSONOVA.
