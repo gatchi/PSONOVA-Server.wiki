@@ -26,7 +26,7 @@ Ideally, each chat command if block would run a corresponding function.  As is, 
 Commands
 --------
 ### /setval
-For setting environmental game values like rates and multipliers.  Syntax is "/setval [var],[value]".  The variables that can be set are:
+For setting environmental game values like rates and multipliers.  Syntax is "/setval [var],[value]".  The variables that can be set:
   * exp (experience rate)
   * raremult (rare drop multiplier)
   * rmob (rare monster appearance multiplier)
