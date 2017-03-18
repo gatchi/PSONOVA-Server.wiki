@@ -3,9 +3,8 @@ When people say "command" or "GM command" with regards to Teth, they are usually
 Here's a list of [[vanilla]] Teth commands:
 :TODO:
 
-Code
-----
-### Send06
+Code (Send06)
+-------------
 Chat commands are handled in [[ship_server.c]] on vanilla teth and in [[funcs4.h]] on PSONOVA in a function called Send06.
 
 At an if blocked started with "if (commandLen)" (approx. line 91 on PSONOVA) is the code for parsing command text.  This is where each command is individually handled.  If you want to tweak a command or add a new one, this is where it'd go.
