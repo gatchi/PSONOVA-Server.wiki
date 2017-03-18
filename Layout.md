@@ -7,8 +7,8 @@ PSONOVA server package is actually a suite of applications used to setup a PSOBB
 - Make Key
 - Newtable
 - [[Login Server|servers#login-server]]
-- Patch Server
-- Ship Server
+- [[Patch Server|servers#patch-server]]
+- [[Ship Server|servers#ship-server]]
 
 Code Layout
 -----------
