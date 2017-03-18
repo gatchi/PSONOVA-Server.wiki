@@ -2,6 +2,7 @@ When people say "command" or "GM command" with regards to Teth, they are usually
 
 Here's a list of Teth chat commands (commands added in PSONOVA marked with P):
   * (P) [[/setval]]
+  * [TODO: finish this section]
 
 Code (Send06)
 -------------
