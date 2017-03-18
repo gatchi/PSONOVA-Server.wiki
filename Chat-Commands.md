@@ -17,8 +17,8 @@ Some variables to consider when tweaking or writing commands:
   * myArgs = the list of arguments (string array)
 
 Useful functions
-  * [[SendB0]] - great for sending feedback to the client user, it displays a text message on their screen
-  * [[SendEE]] - can be used to alert playerbase of the effects of a command being used
-  * [[WriteGM]] and [[WriteLog]] - for logging command use
+  * [[SendB0]], great for sending feedback to the client user, it displays a text message on their screen
+  * [[SendEE]], can be used to alert playerbase of the effects of a command being used
+  * [[WriteGM]] and [[WriteLog]], for logging command use
 
 Ideally, each chat command if block would run a corresponding function.  As is, all the code is stored in the single Send06 function block.
