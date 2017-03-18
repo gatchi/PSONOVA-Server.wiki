@@ -1,7 +1,7 @@
 When people say "command" or "GM command" with regards to Teth, they are usually talking about chat commands.  Chat commands are game functions that are accessible via the chat interface found in lobbies and in the field.  Theyre easy to spot -- they all start with a "/".
 
 Here's a list of Teth chat commands (commands added in PSONOVA marked with P):
-  * (P) [[/setval]]
+  * (P) [[/setval|/setval]]
   * [TODO: finish this section]
 
 Code (Send06)
@@ -22,3 +22,10 @@ Useful functions
   * [[WriteGM]] and [[WriteLog]], for logging command use
 
 Ideally, each chat command if block would run a corresponding function.  As is, all the code is stored in the single Send06 function block.
+
+Commands
+--------
+Here's a detailed explanation of each command
+
+### /setval
+For setting environmental game values like rates and multipliers.
