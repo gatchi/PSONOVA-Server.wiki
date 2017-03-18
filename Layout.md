@@ -6,7 +6,7 @@ PSONOVA server package is actually a suite of applications used to setup a PSOBB
 - Convert Unitxt
 - Make Key
 - Newtable
-- Login [[Server]]
+- [[Login Server|servers#login-server]]
 - Patch Server
 - Ship Server
 
