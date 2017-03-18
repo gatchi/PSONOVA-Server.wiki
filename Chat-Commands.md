@@ -27,6 +27,6 @@ Commands
 --------
 ### /setval
 For setting environmental game values like rates and multipliers.  Syntax is "/setval [var],[value]".  The variables that can be set:
-  * exp (experience rate)
+  * exp (experience multiplier)
   * raremult (rare drop multiplier)
   * rmob (rare monster appearance multiplier)
