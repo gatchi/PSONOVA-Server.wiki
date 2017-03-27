@@ -1,7 +1,8 @@
-When people say "command" or "GM command" with regards to Teth, they are usually talking about chat commands.  Chat commands are game functions that are accessible via the chat interface found in lobbies and in the field.  Theyre easy to spot -- they all start with a "/".
+When people say "command" or "GM command" with regards to [[Teth]], they are usually talking about chat commands.  Chat commands are game functions that are accessible via the chat interface found in lobbies and in the field.  Theyre easy to spot -- they all start with a "/".
 
 Here's a list of Teth chat commands (commands added in PSONOVA marked with P):
   * (P) [[/setval|chat-commands#setval]]
+  * (P) [[/setrare|chat-commands#setrare]]
   * [TODO: finish this section]
 
 Code (Send06)
@@ -25,8 +26,21 @@ Ideally, each chat command if block would run a corresponding function.  As is, 
 
 Commands
 --------
+### /setrare
+For setting mob rare rates.  Syntax is "/setrare [mob_type], [value]".  The mobs codes are:
+  * hildebear
+  * rappy
+  * lilly
+  * slime
+  * merissa
+  * pazuzu
+  * dorphon
+  * kondrieu
+
+Users can use "/setrare list" to print this list in game.
+
 ### /setval
-For setting environmental game values like rates and multipliers.  Syntax is "/setval [var],[value]".  The variables that can be set:
+For setting various environmental game values like rates and multipliers.  Syntax is "/setval [var], [value]".  The variables that can be set:
   * exp (experience multiplier)
   * raremult ([[rare drop multiplier|rates#rare-drop-multiplier]])
   * rmob (rare monster appearance multiplier)
