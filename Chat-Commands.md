@@ -3,7 +3,6 @@ When people say "command" or "GM command" with regards to [[Teth]], they are usu
 Here's a list of Teth chat commands (commands added in PSONOVA marked with P):
   * (P) [[/setval|chat-commands#setval]]
   * (P) [[/setrare|chat-commands#setrare]]
-  * [TODO: finish this section]
 
 Code (Send06)
 -------------
