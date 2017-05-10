@@ -1,4 +1,4 @@
-This is a new feature of PSONOVA.  It's a mock client that can be used via terminal to do admin stuff like sending commands (announcements, updatelocalgms).  That way you don't have to boot-up the full client.  In the future, it may also have diagnostic features.
+This is an upcoming tool for PSONOVA.  It's a mock client that can be used via terminal to do admin stuff like sending commands (announcements, updatelocalgms), allowing administrators not having to boot-up the full client.  In the future, it may also have diagnostic features.
 
 In order to understand this client, you need to understand the process in which ship and client relate ("client" referring to the Admin Client).
 
