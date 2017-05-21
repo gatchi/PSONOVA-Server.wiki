@@ -1,0 +1,3 @@
+This is the main configuration file for the [[login server]] and the [[account_add]] and [[modify-account]] utilities.  It contains network and MySQL information, as well as a few odds-and-ends things like [[GM]] name color and rare mob rates.
+
+Because these settings are stored on the login server and transferred to the [[ship]] when it launches, there is no easy & quick way for reloading tethealla.ini from the ship command line.
