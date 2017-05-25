@@ -11,7 +11,7 @@ Teth has default ports, all of which are connfigurable via ini files (except shi
   - ship listen port: 3455
 - Ship server
   - SHIP port: 5278
-  - DATA port: 5279+
+  - BLOCK ports: 5279+
 
 [add diagram here]
 
