@@ -1,4 +1,4 @@
-Numbers (usually numerators of a ratio) used to determine whether an object (item, rare monster, etc) will appear.  These are the main use of the [[mtwist]] library used by [[Teth|tethealla]] and [[Teth clones|tethealla-clones]] (including PSONOVA).
+Numbers (usually numerators of a ratio) used to determine whether an object (item, rare monster, etc) will appear.  These are the main use of the [[mtwist]] library used by [[Tethealla|tethealla]].
 
 Multipliers
 -----------
