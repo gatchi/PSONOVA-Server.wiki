@@ -1,4 +1,4 @@
-Blue Burst uses a modified (Blowfish)[https://en.wikipedia.org/wiki/Blowfish_(cipher)] encryption scheme.
+Blue Burst uses a modified [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher)) encryption scheme.
 
 Use
 ---
