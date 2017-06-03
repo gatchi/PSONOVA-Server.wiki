@@ -3,7 +3,7 @@ Blue Burst uses a modified [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(ci
 Use
 ---
 ### Ship
-Encryption is pseudo-started when a client connects.  Whenever a ship detects a new client, it sends a sort of welcome packet called [Packet03](http://sharnoth.com/psodevwiki/doku.php?id=net:messages), which contains the ship and client keys in plaintext.  The keys are generated with a random number generator from the [[mtwist]] library ([[mt_lrand]]).
+Encryption is pseudo-started when a client connects.  Whenever a ship detects a new client, it sends a sort of welcome packet called [Packet03](http://sharnoth.com/psodevwiki/doku.php?id=net:messages), which contains the ship and client keys in plaintext.  The keys are generated with a random number generator from the [[mtwist]] library ([[mt_lrand]]).  This is the first step.
 
 In order to decrypt and encrypt future packets, the ship (and the client) must construct two special tables using the keys and a cipher.  This is done via the function [[pso_crypt_table_init_bb]].
 
